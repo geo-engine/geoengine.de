@@ -1,6 +1,9 @@
 @import 'tailwindcss';
 @import '../../node_modules/preline/variants.css'; /* Preline UI */
 @import '@fontsource/poppins';
+@import '@fontsource/poppins/500.css';
+@import '@fontsource/poppins/600.css';
+@import '@fontsource/poppins/700.css';
 
 @theme {
     --color-white: #fff;
