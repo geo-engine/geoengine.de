@@ -4,20 +4,27 @@
         "title": "From Biodiversity Research to Report-ready Metrics: Biodiversity Indicators as Services based on Geo Engine",
         "url": "https://doi.org/10.5194/wbf2026-170",
         "source": "World Biodiversity Forum 2026, Davos, Switzerland, 14–19 Jun 2026, WBF2026-170",
-        "id": 44
+        "id": 45
     },
     {
         "authors": "Seonyoung Park, Minji Koh, Haedam Baek, Minsu Cho, Byung-gil Kim, Zeyd Boukhers, Gyunam Park, Christian Beilschmidt, Johannes Drönner",
         "title": "AI-BioDynamics: Artificial Intelligence for Biodiversity Mapping and Conservation Decision-Making",
         "url": "https://doi.org/10.5194/egusphere-egu26-16158",
         "source": "EGU General Assembly 2026, Vienna, Austria, 3–8 May 2026, EGU26-16158",
-        "id": 43
+        "id": 44
     },
     {
         "authors": "Christian Beilschmidt, Johannes Drönner",
         "title": "ML mit Satellitenbildern in der Geo Engine: Eine Operationalisierung von ML-Diensten",
         "url": "https://pretalx.com/fossgis2026/talk/LKYU7Q/",
         "source": "FOSSGIS 2026",
+        "id": 43
+    },
+    {
+        "authors": "Christian Beilschmidt, Michael Mattig",
+        "title": "Verbesserung der Feldfruchterkennung auf Basis von hyperspektralen EnMAP-Daten unter Verwendung der Geo-Engine; Teilvorhaben: Geo Engine",
+        "url": "https://doi.org/10.34657/43731",
+        "source": "Schlussbericht, Technische Informationsbibliothek (TIB) 2026",
         "id": 42
     },
     {
@@ -42,7 +49,7 @@
         "id": 39
     },
     {
-        "authors": "Dominik Brandenstein, Christian Beilschmidt, Johannes Drönnner, Nikolaus Glombiewski, Michael Mattig, Bernhard Seeger",
+        "authors": "Dominik Brandenstein, Christian Beilschmidt, Johannes Drönner, Nikolaus Glombiewski, Michael Mattig, Bernhard Seeger",
         "title": "The Case for XCIP: Bridging User and Data Provider Expectations in Research Infrastructures",
         "url": "https://doi.org/10.18420/BTW2025-115",
         "source": "BTW Workshops 2025: 93-103",
@@ -191,14 +198,14 @@
     {
         "authors": "Christian Beilschmidt, Johannes Drönner, Nikolaus Glombiewski, Michael Körber, Michael Mattig, Andreas Morgen, Bernhard Seeger",
         "title": "VAT to the Future: Extrapolating Visual Complex Event Processing.",
-        "url": "https://www.easychair.org/publications/paper/P7xv",
+        "url": "https://easychair.org/publications/paper/P7xv",
         "source": "OpenSky 2019: 25-36",
         "id": 17
     },
     {
         "authors": "Christian Beilschmidt, Michael Mattig, Thomas Fober, Bernhard Seeger",
         "title": "An Efficient Method for Exploratory Data Visualization of Big Spatial Data on Commodity Hardware.",
-        "url": "https://dx.doi.org/10.18420/inf2019_34",
+        "url": "https://doi.org/10.18420/inf2019_34",
         "source": "INFORMATIK 2019",
         "id": 16
     },
@@ -275,7 +282,7 @@
     {
         "authors": "Christian Beilschmidt, Thomas Fober, Michael Mattig, Bernhard Seeger",
         "title": "A Linear-Time Algorithm for the Aggregation and Visualization of Big Spatial Point Data.",
-        "url": "http://doi.acm.org/10.1145/3139958.3140037",
+        "url": "https://doi.org/10.1145/3139958.3140037",
         "source": "SIGSPATIAL/GIS 2017: 73:1-73:4",
         "id": 5
     },
@@ -289,7 +296,7 @@
     {
         "authors": "Christian Authmann, Christian Beilschmidt, Johannes Drönner, Michael Mattig, Bernhard Seeger",
         "title": "VAT: A System for Visualizing, Analyzing and Transforming Spatial Data in Science.",
-        "url": "http://link.springer.com/article/10.1007%2Fs13222-015-0197-y",
+        "url": "https://doi.org/10.1007/s13222-015-0197-y",
         "source": "Datenbank-Spektrum 15(3): 175-184 (2015)",
         "id": 3
     },
