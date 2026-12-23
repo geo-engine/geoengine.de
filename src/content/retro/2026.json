@@ -205,6 +205,12 @@
         },
         "center": [8.767, 50.797],
         "zoom": 12,
+        "image": "../../images/retrospective/2026/future-lab.jpg",
+        "imageAlt": {
+            "de": "Drei Jugendliche stellen beim future.lab ihre Geschäftsidee vor, die Gesichter sind verpixelt",
+            "en": "Three students pitch their business idea at the future.lab, their faces are pixelated"
+        },
+        "imageAttribution": "Foto: Katrina Friese / Regionalmanagement Mittelhessen (Gesichter verpixelt)",
         "description": {
             "de": "44 Schülerinnen und Schüler haben an der Adolf-Reichwein-Schule an einem Tag acht Geschäftsideen entwickelt. Wir haben sie als Mentor begleitet.",
             "en": "44 students developed eight business ideas in a single day at Adolf-Reichwein-Schule. We supported them as a mentor."
