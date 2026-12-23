@@ -1,8 +1,7 @@
 ---
-import 'maplibre-gl/dist/maplibre-gl.css';
-import '@fontsource/poppins/400.css';
-import '@fontsource/poppins/600.css';
-import '../styles/retro-2026.css';
+// Linked by hand, because Astro would bundle imported stylesheets into all other pages, too
+import mapStylesUrl from 'maplibre-gl/dist/maplibre-gl.css?url';
+import stylesUrl from '../styles/retro-2026.css?url';
 
 import Favicons from '../components/Favicons.astro';
 
@@ -23,6 +22,8 @@ const {title, description} = Astro.props;
         <meta name="generator" content={Astro.generator} />
         <meta name="description" content={description} />
         <title>{title} - Geo Engine</title>
+        <link rel="stylesheet" href={mapStylesUrl} />
+        <link rel="stylesheet" href={stylesUrl} />
         <script is:inline>
             // Show the game right away if the browser supports it, and the plain page otherwise.
             if (typeof WebAssembly === 'object' && document.createElement('canvas').getContext('webgl2')) {
