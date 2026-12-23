@@ -1,0 +1,238 @@
+[
+    {
+        "id": "innovation-meets-finance",
+        "date": "2026-01-21",
+        "title": {
+            "de": "Innovation meets Finance",
+            "en": "Innovation meets Finance"
+        },
+        "place": {
+            "de": "Gießen",
+            "en": "Gießen"
+        },
+        "center": [8.6935, 50.5665],
+        "zoom": 11.5,
+        "image": "../../images/retrospective/2026/innovation-meets-finance.jpg",
+        "imageAlt": {
+            "de": "Stand der Geo Engine bei Innovation meets Finance",
+            "en": "Geo Engine booth at Innovation meets Finance"
+        },
+        "description": {
+            "de": "Zum Jahresauftakt waren wir mit einem eigenen Stand bei Innovation meets Finance Mittelhessen. Dort haben wir gezeigt, wie aus Geodaten Entscheidungen werden, zum Beispiel für das ESG-Reporting.",
+            "en": "We started the year with our own booth at Innovation meets Finance Mittelhessen, showing how geodata turns into decisions, for example in ESG reporting."
+        }
+    },
+    {
+        "id": "biois",
+        "date": "2026-03-25",
+        "title": {
+            "de": "BINaRi und BioIS",
+            "en": "BINaRi and BioIS"
+        },
+        "place": {
+            "de": "Marburg",
+            "en": "Marburg"
+        },
+        "center": [8.7702, 50.809],
+        "zoom": 11.8,
+        "image": "../../images/posts/2026-03-biois.png",
+        "imageAlt": {
+            "de": "Oberfläche des Biodiversity Indicator Service",
+            "en": "User interface of the Biodiversity Indicator Service"
+        },
+        "description": {
+            "de": "Im Projekt BINaRi entwickeln wir Biodiversitätsindikatoren für das Nachhaltigkeitsreporting. Unser Biodiversity Indicator Service (BioIS) prüft Standorte auf nahe Schutzgebiete und ermittelt versiegelte Flächen, passend zu VS und VSME. Gefördert wird das Projekt von Push!-Hessen.",
+            "en": "In the BINaRi project, we develop biodiversity indicators for sustainability reporting. Our Biodiversity Indicator Service (BioIS) checks sites for nearby protected areas and determines sealed surfaces, in line with VS and VSME. The project is funded by Push!-Hessen."
+        },
+        "post": "2026-03-binari"
+    },
+    {
+        "id": "fossgis",
+        "date": "2026-03-26",
+        "title": {
+            "de": "FOSSGIS 2026",
+            "en": "FOSSGIS 2026"
+        },
+        "place": {
+            "de": "Göttingen",
+            "en": "Göttingen"
+        },
+        "center": [9.9368, 51.542],
+        "zoom": 11.8,
+        "image": "../../images/retrospective/2026/fossgis.jpg",
+        "imageAlt": {
+            "de": "Zwei Mitglieder unseres Teams unter dem FOSSGIS-Banner",
+            "en": "Two members of our team below the FOSSGIS banner"
+        },
+        "description": {
+            "de": "Auf der FOSSGIS-Konferenz in Göttingen haben wir gezeigt, wie sich maschinelles Lernen mit Satellitenbildern in der Geo Engine als Dienst betreiben lässt.",
+            "en": "At the FOSSGIS conference in Göttingen, we showed how to run machine learning on satellite images as a service in the Geo Engine."
+        },
+        "link": "https://pretalx.com/fossgis2026/talk/LKYU7Q/"
+    },
+    {
+        "id": "ai-biodynamics",
+        "date": "2026-05-04",
+        "dateLabel": {
+            "de": "Frühjahr 2026",
+            "en": "Spring 2026"
+        },
+        "title": {
+            "de": "AI-BioDynamics",
+            "en": "AI-BioDynamics"
+        },
+        "place": {
+            "de": "Schloss Birlinghoven",
+            "en": "Birlinghoven Castle"
+        },
+        "center": [7.2046, 50.7497],
+        "zoom": 12,
+        "image": "../../images/posts/AI-BioDynamics 2026.jpeg",
+        "imageAlt": {
+            "de": "Das Projektteam von AI-BioDynamics vor Schloss Birlinghoven",
+            "en": "The AI-BioDynamics project team at Birlinghoven Castle"
+        },
+        "description": {
+            "de": "Im Schloss Birlinghoven haben wir mit Fraunhofer FIT, der Seoul National University of Science and Technology und der Kwangwoon University die nächsten Schritte im Projekt AI-BioDynamics abgestimmt.",
+            "en": "At Birlinghoven Castle, we planned the next steps of the AI-BioDynamics project with Fraunhofer FIT, Seoul National University of Science and Technology and Kwangwoon University."
+        },
+        "imageAttribution": "Foto: Zeyd Boukhers",
+        "post": "2026-05-ai-biodynamics-world-biodiversity-forum"
+    },
+    {
+        "id": "world-biodiversity-forum",
+        "date": "2026-06-15",
+        "title": {
+            "de": "World Biodiversity Forum",
+            "en": "World Biodiversity Forum"
+        },
+        "place": {
+            "de": "Davos",
+            "en": "Davos"
+        },
+        "center": [9.8355, 46.8027],
+        "zoom": 11.8,
+        "image": "../../images/retrospective/2026/world-biodiversity-forum.jpg",
+        "imageAlt": {
+            "de": "Gruppenfoto beim World Biodiversity Forum in Davos",
+            "en": "Group photo at the World Biodiversity Forum in Davos"
+        },
+        "description": {
+            "de": "In Davos haben wir unsere Infrastruktur zur Datenverarbeitung und BioIS vorgestellt. BioIS berechnet Biodiversitätsindikatoren direkt aus Satellitenbildern wie denen von Sentinel-2.",
+            "en": "In Davos, we presented our data processing infrastructure and BioIS, which computes biodiversity indicators directly from satellite images such as those of Sentinel-2."
+        },
+        "post": "2026-05-ai-biodynamics-world-biodiversity-forum"
+    },
+    {
+        "id": "esa-eo-industry-day",
+        "date": "2026-07-09",
+        "title": {
+            "de": "ESA EO Industry Day",
+            "en": "ESA EO Industry Day"
+        },
+        "place": {
+            "de": "München",
+            "en": "Munich"
+        },
+        "center": [11.593, 48.1438],
+        "zoom": 11.8,
+        "image": "../../images/retrospective/2026/esa-eo-industry-day.jpg",
+        "imageAlt": {
+            "de": "Eröffnung des ESA EO Industry Day im Bayerischen Wirtschaftsministerium",
+            "en": "Opening of the ESA EO Industry Day at the Bavarian Ministry of Economic Affairs"
+        },
+        "description": {
+            "de": "Beim ESA EO Industry Day im Bayerischen Wirtschaftsministerium ging es um die Erdbeobachtungsprogramme der ESA und um Chancen für Unternehmen. Wir waren dabei.",
+            "en": "The ESA EO Industry Day at the Bavarian Ministry of Economic Affairs was about ESA’s Earth observation programmes and the opportunities for companies. We were there."
+        }
+    },
+    {
+        "id": "innospace",
+        "date": "2026-09-23",
+        "title": {
+            "de": "INNOspace-Jahreskonferenz",
+            "en": "INNOspace Annual Conference"
+        },
+        "place": {
+            "de": "Bonn",
+            "en": "Bonn"
+        },
+        "center": [7.0925, 50.7345],
+        "zoom": 11.8,
+        "image": "../../images/retrospective/2026/innospace.jpg",
+        "imageAlt": {
+            "de": "Christian Beilschmidt vor dem BioIS-Poster",
+            "en": "Christian Beilschmidt in front of the BioIS poster"
+        },
+        "description": {
+            "de": "Auf der INNOspace-Jahreskonferenz haben wir BioIS mit einem Poster vorgestellt: Biodiversitäts- und Klimaindikatoren für das Nachhaltigkeitsmanagement in Unternehmen.",
+            "en": "At the INNOspace Annual Conference, we presented BioIS with a poster: biodiversity and climate indicators for sustainability management in companies."
+        }
+    },
+    {
+        "id": "dlr-zukunftswerkstatt",
+        "date": "2026-11-04",
+        "title": {
+            "de": "DLR Zukunftswerkstatt Erdbeobachtung",
+            "en": "DLR Earth Observation Workshop"
+        },
+        "place": {
+            "de": "Bonn",
+            "en": "Bonn"
+        },
+        "center": [7.12, 50.72],
+        "zoom": 11.8,
+        "image": "../../images/retrospective/2026/dlr-zukunftswerkstatt.jpg",
+        "imageAlt": {
+            "de": "Poster zu EOdyssey im CODE-DE-Lab",
+            "en": "Poster about EOdyssey in the CODE-DE-Lab"
+        },
+        "description": {
+            "de": "In Bonn haben wir EOdyssey gezeigt: einen Viewer auf Basis der Geo Engine, mit dem sich Satellitendaten im CODE-DE-Lab direkt im Browser erkunden und auswerten lassen.",
+            "en": "In Bonn, we showed EOdyssey: a viewer based on the Geo Engine for exploring and analysing satellite data in the CODE-DE-Lab right in the browser."
+        }
+    },
+    {
+        "id": "future-lab",
+        "date": "2026-12-03",
+        "title": {
+            "de": "future.lab 4.0",
+            "en": "future.lab 4.0"
+        },
+        "place": {
+            "de": "Marburg",
+            "en": "Marburg"
+        },
+        "center": [8.767, 50.797],
+        "zoom": 12,
+        "description": {
+            "de": "44 Schülerinnen und Schüler haben an der Adolf-Reichwein-Schule an einem Tag acht Geschäftsideen entwickelt. Wir haben sie als Mentor begleitet.",
+            "en": "44 students developed eight business ideas in a single day at Adolf-Reichwein-Schule. We supported them as a mentor."
+        },
+        "link": "https://mittelhessen.eu/news/entrepreneurship-im-klassenzimmer-mittelhessen-digital-x-future-lab-4-0/"
+    },
+    {
+        "id": "buendnis-biodiversitaet",
+        "date": "2026-12-15",
+        "title": {
+            "de": "Bündnis für Biodiversität",
+            "en": "Alliance for Biodiversity"
+        },
+        "place": {
+            "de": "Frankfurt",
+            "en": "Frankfurt"
+        },
+        "center": [8.6783, 50.1153],
+        "zoom": 11.8,
+        "image": "../../images/posts/buendnis-biodiversitaet-2026.jpg",
+        "imageAlt": {
+            "de": "Übergabe der Mitgliedsurkunde in der IHK Frankfurt",
+            "en": "Handover of the membership certificate at the IHK Frankfurt"
+        },
+        "description": {
+            "de": "Zum Jahresabschluss sind wir Gründungsmitglied im Bündnis für Biodiversität Frankfurt und Wiesbaden geworden. Die Urkunde gab es bei der Gründungsfeier in der IHK Frankfurt am Main.",
+            "en": "To round off the year, we became a founding member of the Alliance for Biodiversity Frankfurt and Wiesbaden. We received our certificate at the founding ceremony at the IHK Frankfurt am Main."
+        },
+        "post": "2026-12-17-buendnis-biodiversitaet"
+    }
+]

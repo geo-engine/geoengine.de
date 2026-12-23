@@ -1,0 +1,271 @@
+---
+import {Image, Picture} from 'astro:assets';
+import {getEntry} from 'astro:content';
+import Satellite from '../components/retro-2026/Satellite.astro';
+import {currentLanguage, slugToPostLink, useTranslations, withBase} from '../i18n/utils';
+import Logo from '../images/GeoEngine_Mainlogo_Line_Schutzraum_4c_weiss.svg';
+import Retro2026 from '../layouts/Retro2026.astro';
+
+const lang = currentLanguage(Astro.currentLocale);
+const t = useTranslations(lang);
+const title = `${t('retrospective')} 2026`;
+
+const entry = await getEntry('retro', '2026');
+if (!entry) throw new Error('Missing content for the 2026 retrospective');
+const stations = entry.data;
+
+const tt = {
+    de: {
+        header: 'Unser Jahr 2026 aus dem All',
+        intro: 'Zehn Highlights warten auf der Karte. Fliegt mit dem Satelliten hin und fotografiert sie.',
+        start: 'Mission starten',
+        list: 'Alle Highlights ansehen',
+        play: 'Zur Satelliten-Mission',
+        keys: 'Steuert mit den Pfeiltasten oder haltet die Maus auf der Karte gedrückt. Die Leertaste löst aus.',
+        touch: 'Haltet den Finger auf die Karte, und der Satellit fliegt hin.',
+        shoot: 'Aufnahme',
+        autopilot: 'Autopilot',
+        progress: 'Highlights',
+        previous: 'Zurück',
+        next: 'Nächstes Bild',
+        close: 'Weiterfliegen',
+        finish: 'Zum Abschluss',
+        post: 'Zum Beitrag',
+        link: 'Mehr dazu',
+        finale: 'Mission erfüllt!',
+        outro: `Regt eines dieser Themen bei euch eine Projektidee an oder wollt ihr mehr wissen? Dann <a href="${withBase('/kontakt/')}">meldet euch gerne bei uns</a>!`,
+        again: 'Nochmal fliegen',
+        share: 'Teilen',
+        website: 'Zu unserer Webseite',
+        home: withBase('/'),
+        messages: {
+            fly: 'Nächstes Ziel: {place}. Das Lichtfeld muss über dem Ort sein.',
+            ready: '{place} ist im Bild. Jetzt auslösen!',
+            multi: '{count} Highlights im Bild. Jetzt auslösen!',
+            missed: 'Daneben! {place} ist noch {distance} km entfernt.',
+            autopilot: 'Der Autopilot fliegt nach {place}.',
+            caught: 'Aufnahme gelungen',
+            caughtMulti: 'Bild {index} von {count} aus einer Aufnahme',
+            album: 'Aus eurem Album',
+            finale: 'Ihr habt {count} Highlights mit {shots} Aufnahmen eingefangen.',
+            perfect: 'Weniger geht kaum!',
+            better: 'Tipp: Liegen Orte nah beieinander, passen sie auf ein Bild.',
+            copied: 'Link kopiert',
+            failed: 'Die Mission konnte nicht starten. Hier sind alle Highlights zum Lesen.',
+        },
+    },
+    en: {
+        header: 'Our year 2026 from space',
+        intro: 'Ten highlights are waiting on the map. Fly there with the satellite and take their picture.',
+        start: 'Start the mission',
+        list: 'See all highlights',
+        play: 'Go to the satellite mission',
+        keys: 'Steer with the arrow keys or hold down the mouse on the map. The space bar takes a photo.',
+        touch: 'Keep your finger on the map and the satellite flies there.',
+        shoot: 'Take photo',
+        autopilot: 'Autopilot',
+        progress: 'Highlights',
+        previous: 'Back',
+        next: 'Next picture',
+        close: 'Keep flying',
+        finish: 'Finish',
+        post: 'Read the post',
+        link: 'Read more',
+        finale: 'Mission accomplished!',
+        outro: `Do any of these topics spark a project idea, or would you like to know more? Feel free to <a href="${withBase('/en/contact/')}">reach out to us</a>!`,
+        again: 'Fly again',
+        share: 'Share',
+        website: 'Visit our website',
+        home: withBase('/en/'),
+        messages: {
+            fly: 'Next target: {place}. The beam has to cover it.',
+            ready: '{place} is in view. Take the photo!',
+            multi: '{count} highlights in view. Take the photo!',
+            missed: 'Missed! {place} is still {distance} km away.',
+            autopilot: 'The autopilot is flying to {place}.',
+            caught: 'Photo taken',
+            caughtMulti: 'Picture {index} of {count} from one photo',
+            album: 'From your album',
+            finale: 'You captured {count} highlights with {shots} photos.',
+            perfect: 'Hard to beat!',
+            better: 'Tip: places close to each other fit into one photo.',
+            copied: 'Link copied',
+            failed: 'The mission could not start. Here are all highlights to read.',
+        },
+    },
+}[lang];
+
+const dateFormat = new Intl.DateTimeFormat(lang, {dateStyle: 'long', timeZone: 'UTC'});
+
+const config = {
+    lang,
+    messages: tt.messages,
+    stations: stations.map(({title, place, center, zoom}) => ({title: title[lang], place: place[lang], center, zoom})),
+};
+---
+
+<Retro2026 title={title} description={tt.intro}>
+    <div id="page">
+        <header>
+            <Image src={Logo} format="svg" alt="Geo Engine" />
+            <h1>{tt.header}</h1>
+            <p id="failed" hidden>
+                {tt.messages.failed}
+            </p>
+            <button id="play" type="button" hidden>
+                {tt.play}
+            </button>
+        </header>
+
+        <main>
+            {stations.map((station) => (
+                <article class="station">
+                    <p class="meta">
+                        {station.dateLabel?.[lang] ?? dateFormat.format(station.date)}, {station.place[lang]}
+                    </p>
+                    <h2>{station.title[lang]}</h2>
+                    {station.image && (
+                        <figure>
+                            <Picture
+                                src={station.image}
+                                alt={station.imageAlt?.[lang] ?? ''}
+                                widths={[480, 768, 1024]}
+                                sizes="(max-width: 480px) 100vw, 480px"
+                            />
+                            {station.imageAttribution && <figcaption>{station.imageAttribution}</figcaption>}
+                        </figure>
+                    )}
+                    <p>{station.description[lang]}</p>
+                    {station.post && (
+                        <p>
+                            <a href={slugToPostLink(lang, `${station.post}/`)} target="_blank">
+                                {tt.post}
+                            </a>
+                        </p>
+                    )}
+                    {station.link && (
+                        <p>
+                            <a href={station.link} target="_blank" rel="noopener">
+                                {tt.link}
+                            </a>
+                        </p>
+                    )}
+                </article>
+            ))}
+        </main>
+
+        <footer>
+            <p set:html={tt.outro} />
+            <p>
+                <a href={tt.home}>{tt.website}</a>
+            </p>
+            <p>© 2026 Geo Engine GmbH</p>
+        </footer>
+    </div>
+
+    <div id="game" data-config={JSON.stringify(config)}>
+        <div id="map"></div>
+        <Satellite />
+        <div id="flash"></div>
+
+        <section id="intro">
+            <Image src={Logo} format="svg" alt="Geo Engine" />
+            <h1>{tt.header}</h1>
+            <p>{tt.intro}</p>
+            <p class="hint keys">{tt.keys}</p>
+            <p class="hint touch">{tt.touch}</p>
+            <div class="buttons">
+                <button id="start" type="button" class="primary" disabled>
+                    {tt.start}
+                </button>
+                <button type="button" class="show-list">
+                    {tt.list}
+                </button>
+            </div>
+        </section>
+
+        <div id="hud">
+            <div id="progress" class="panel">
+                <strong id="count"></strong>
+                <ol aria-label={tt.progress}>
+                    {stations.map((station, i) => (
+                        <li>
+                            <button type="button" data-album={i} title={station.title[lang]} aria-label={station.title[lang]} disabled />
+                        </li>
+                    ))}
+                </ol>
+            </div>
+            <div id="compass" class="panel">
+                <svg viewBox="-12 -12 24 24" width="32" height="32" aria-hidden="true">
+                    <path id="arrow" d="M0-10 7 8 0 4-7 8z" fill="currentColor"></path>
+                </svg>
+                <span>
+                    <strong id="target"></strong>
+                    <br />
+                    <span id="distance"></span>
+                </span>
+            </div>
+            <div id="controls">
+                <p id="message" class="panel" role="status"></p>
+                <div class="buttons">
+                    <button id="shoot" type="button" class="primary">
+                        {tt.shoot}
+                    </button>
+                    <button id="autopilot" type="button" aria-pressed="false">
+                        {tt.autopilot}
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <section id="story" hidden tabindex="-1">
+            <p id="caught"></p>
+            <div id="story-content"></div>
+            <div class="buttons">
+                <button id="previous" type="button">
+                    {tt.previous}
+                </button>
+                <button id="next" type="button" class="primary">
+                    {tt.next}
+                </button>
+                <button id="close" type="button" class="primary" data-continue={tt.close} data-finish={tt.finish}></button>
+            </div>
+        </section>
+
+        <section id="finale" hidden tabindex="-1">
+            <h2>{tt.finale}</h2>
+            <p id="summary"></p>
+            <ul>
+                {stations.map((station, i) => (
+                    <li>
+                        <button type="button" data-album={i}>
+                            {station.image && <Image src={station.image} alt="" width={320} />}
+                            <span>{station.title[lang]}</span>
+                        </button>
+                    </li>
+                ))}
+            </ul>
+            <p set:html={tt.outro} />
+            <div class="buttons">
+                <button id="again" type="button" class="primary">
+                    {tt.again}
+                </button>
+                <button id="share" type="button">
+                    {tt.share}
+                </button>
+                <button type="button" class="show-list">
+                    {tt.list}
+                </button>
+            </div>
+            <p>
+                <a href={tt.home}>{tt.website}</a>
+            </p>
+        </section>
+    </div>
+
+    <script>
+        import {startGame} from '../components/retro-2026/game';
+
+        startGame();
+    </script>
+</Retro2026>
