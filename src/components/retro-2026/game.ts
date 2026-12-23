@@ -206,7 +206,7 @@ async function run() {
         const {x, y} = map.project([mission.lon, mission.lat]);
         const left = ring.reduce((a, b) => (b.x < a.x ? b : a));
         const right = ring.reduce((a, b) => (b.x > a.x ? b : a));
-        element('beam').setAttribute('points', `${x},${y - ALTITUDE + 18} ${left.x},${left.y} ${right.x},${right.y}`);
+        element('beam').setAttribute('points', `${x},${y - ALTITUDE + 25} ${left.x},${left.y} ${right.x},${right.y}`);
         element('craft').setAttribute('transform', `translate(${x} ${y - ALTITUDE}) rotate(${mission.drift * 14})`);
     }
 

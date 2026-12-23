@@ -1,3 +1,7 @@
+---
+import {withBase} from '../../i18n/utils';
+---
+
 <svg id="satellite" aria-hidden="true">
     <defs>
         <linearGradient id="beam-fill" x1="0" y1="0" x2="0" y2="1">
@@ -8,13 +12,13 @@
     <polygon id="beam" fill="url(#beam-fill)"></polygon>
     <g id="craft">
         <g fill="#0f4493" stroke="#92d2e3" stroke-width="1.5">
-            <rect x="-52" y="-10" width="34" height="20"></rect>
-            <rect x="18" y="-10" width="34" height="20"></rect>
-            <path d="M-41-10v20M-30-10v20M29-10v20M41-10v20M-52 0h34M18 0h34"></path>
+            <rect x="-66" y="-12" width="39" height="24"></rect>
+            <rect x="27" y="-12" width="39" height="24"></rect>
+            <path d="M-53-12v24M-40-12v24M40-12v24M53-12v24M-66 0h39M27 0h39"></path>
         </g>
-        <path d="M-18 0h36" stroke="#fff" stroke-width="3"></path>
-        <rect x="-11" y="-15" width="22" height="28" rx="3" fill="#f4f4f0" stroke="#333" stroke-width="1.5"></rect>
-        <rect x="-11" y="-3" width="22" height="5" fill="#3fab39"></rect>
-        <path d="M-6 13h12l3 7h-18z" fill="#333"></path>
+        <path d="M-27 0h54" stroke="#fff" stroke-width="3"></path>
+        <path d="M-7 18h14l4 8h-22z" fill="#333"></path>
+        <rect x="-20" y="-21" width="40" height="40" rx="4" fill="#fff" stroke="#333" stroke-width="1.5"></rect>
+        <image href={withBase('/favicon.svg')} x="-16" y="-17" width="32" height="32" />
     </g>
 </svg>
