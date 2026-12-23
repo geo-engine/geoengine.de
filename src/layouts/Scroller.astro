@@ -1,5 +1,6 @@
 ---
-import 'maplibre-gl/dist/maplibre-gl.css';
+// Linked by hand, because Astro would bundle imported stylesheets into all other pages, too
+import mapStylesUrl from 'maplibre-gl/dist/maplibre-gl.css?url';
 import stylesUrl from '../styles/scroller.css?url';
 
 import {useTranslations} from '../i18n/utils';
@@ -99,6 +100,7 @@ const pageTitle = `${title} - Geo Engine`;
 
         window.addEventListener('resize', scroller.resize);
     </script>
+    <link rel="stylesheet" href={mapStylesUrl} />
     <link rel="stylesheet" href={stylesUrl} />
 
     <body>
