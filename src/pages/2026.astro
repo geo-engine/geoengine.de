@@ -95,6 +95,7 @@ const tt = {
     },
 }[lang];
 
+const copyright = '© 2026 Geo Engine GmbH';
 const dateFormat = new Intl.DateTimeFormat(lang, {dateStyle: 'long', timeZone: 'UTC'});
 
 const config = {
@@ -159,7 +160,7 @@ const config = {
             <p>
                 <a href={tt.home}>{tt.website}</a>
             </p>
-            <p>© 2026 Geo Engine GmbH</p>
+            <p>{copyright}</p>
         </footer>
     </div>
 
@@ -182,6 +183,7 @@ const config = {
                     {tt.list}
                 </button>
             </div>
+            <p class="copyright">{copyright}</p>
         </section>
 
         <div id="hud">
@@ -260,6 +262,7 @@ const config = {
             <p>
                 <a href={tt.home}>{tt.website}</a>
             </p>
+            <p class="copyright">{copyright}</p>
         </section>
     </div>
 

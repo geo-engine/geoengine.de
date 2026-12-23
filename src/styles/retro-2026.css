@@ -241,6 +241,10 @@ html:not(.playing) #game {
 #finale .buttons {
     justify-content: center;
 }
+#game .copyright {
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
 #game:not([data-mode='intro']) #intro {
     display: none;
 }
@@ -475,9 +479,6 @@ html:not(.playing) #game {
 }
 
 @media (max-width: 40rem) {
-    #game[data-mode='intro'] .maplibregl-ctrl-attrib {
-        background-color: transparent;
-    }
     #intro,
     #finale {
         padding: 1.25rem;

@@ -148,6 +148,8 @@ async function run() {
         interactive: false,
         attributionControl: {compact: true},
     });
+    // MapLibre unfolds compact attributions at first, unless they are already marked as compact
+    document.querySelector('.maplibregl-ctrl-attrib')?.classList.add('maplibregl-compact');
 
     // One pin for all stations of a place
     const pins = Map.groupBy(stations.keys(), (i) => stations[i].place);
@@ -460,12 +462,6 @@ async function run() {
     start.addEventListener('click', () => {
         // a focused button would swallow the space bar
         start.blur();
-        if (narrow.matches) {
-            // the attribution would cover the controls; it stays available behind its button
-            const attribution = document.querySelector('.maplibregl-ctrl-attrib');
-            attribution?.classList.remove('maplibregl-compact-show');
-            attribution?.removeAttribute('open');
-        }
         takeOff(4000);
         requestAnimationFrame(frame);
     });
