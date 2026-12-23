@@ -107,6 +107,34 @@ const scroller = defineCollection({
             }),
         ),
 });
+
+const translated = z.object({
+    de: z.string().nonempty(),
+    en: z.string().nonempty(),
+});
+
+const retro = defineCollection({
+    loader: glob({pattern: '*.json', base: './src/content/retro'}),
+    schema: ({image}) =>
+        z.array(
+            z.object({
+                id: z.string().nonempty().max(100),
+                date: z.coerce.date(),
+                dateLabel: translated.optional(), // replaces the date if the exact day is unknown
+                title: translated,
+                place: translated,
+                center: z.array(z.number()).length(2),
+                zoom: z.number().positive(),
+                image: image().optional(),
+                imageAlt: translated.optional(),
+                imageAttribution: z.string().nonempty().optional(),
+                description: translated,
+                post: z.string().nonempty().optional(), // slug of a post
+                link: z.url().optional(),
+            }),
+        ),
+});
+
 // 4. Export a single `collections` object to register your collection(s)
 export const collections = {
     data,
@@ -114,6 +142,7 @@ export const collections = {
     posts,
     publications,
     references,
+    retro,
     scroller,
     services,
 };
